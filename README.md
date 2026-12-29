@@ -42,7 +42,14 @@ As a software developer I've written lots of code before but I wanted to tackle 
 
   ```powershell
   # Assumes execution from project root
-  start 'installer\assets\software\Pinball\checksum.sha1'
+  Get-Content 'installer\assets\software\Pinball\checksum.sha1' | ForEach-Object {
+      if ($_ -match '^([a-fA-F0-9]{40})\s+\*?(.+)$') {
+          $expected = $matches[1].ToUpper()
+          $file = Join-Path 'installer\assets\software\Pinball' $matches[2].Trim()
+          $actual = (Get-FileHash $file -Algorithm SHA1).Hash
+          [PSCustomObject]@{ File = $matches[2].Trim(); Match = ($expected -eq $actual) }
+      }
+  }
   ```
 
 ### 3. Latest  [k4zmu2a/SpaceCadetPinball](https://github.com/k4zmu2a/SpaceCadetPinball/releases) release (currently [v2.1.0](https://github.com/k4zmu2a/SpaceCadetPinball/releases/tag/Release_2.1.0))
@@ -64,8 +71,23 @@ As a software developer I've written lots of code before but I wanted to tackle 
 - Verify checksums
   ```powershell
   # Assumes execution from project root
-  start 'installer\assets\software\SpaceCadetPinballx64Win\checksum.sha1'
-  start 'installer\assets\software\SpaceCadetPinballx86Win\checksum.sha1'
+  Get-Content 'installer\assets\software\SpaceCadetPinballx64Win\checksum.sha1' | ForEach-Object {
+      if ($_ -match '^([a-fA-F0-9]{40})\s+\*?(.+)$') {
+          $expected = $matches[1].ToUpper()
+          $file = Join-Path 'installer\assets\software\SpaceCadetPinballx64Win' $matches[2].Trim()
+          $actual = (Get-FileHash $file -Algorithm SHA1).Hash
+          [PSCustomObject]@{ File = $matches[2].Trim(); Match = ($expected -eq $actual) }
+      }
+  }
+  
+  Get-Content 'installer\assets\software\SpaceCadetPinballx86Win\checksum.sha1' | ForEach-Object {
+      if ($_ -match '^([a-fA-F0-9]{40})\s+\*?(.+)$') {
+          $expected = $matches[1].ToUpper()
+          $file = Join-Path 'installer\assets\software\SpaceCadetPinballx86Win' $matches[2].Trim()
+          $actual = (Get-FileHash $file -Algorithm SHA1).Hash
+          [PSCustomObject]@{ File = $matches[2].Trim(); Match = ($expected -eq $actual) }
+      }
+  }
   ```
 
 ### 4. ___Optional__:_ Full Tilt! Pinball - Space Cadet Files
@@ -76,7 +98,14 @@ As a software developer I've written lots of code before but I wanted to tackle 
 - Verify checksums
   ```powershell
   # Assumes execution from project root
-  start 'installer\assets\software\CADET\checksum.sha1'
+  Get-Content 'installer\assets\software\CADET\checksum.sha1' | ForEach-Object {
+      if ($_ -match '^([a-fA-F0-9]{40})\s+\*?(.+)$') {
+          $expected = $matches[1].ToUpper()
+          $file = Join-Path 'installer\assets\software\CADET' $matches[2].Trim()
+          $actual = (Get-FileHash $file -Algorithm SHA1).Hash
+          [PSCustomObject]@{ File = $matches[2].Trim(); Match = ($expected -eq $actual) }
+      }
+  }
   ```
 
 ### 5. Check project structure
