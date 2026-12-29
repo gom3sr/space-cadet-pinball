@@ -7,7 +7,7 @@
 
 ; defines
 !define $PRODUCT_NAME "3D Pinball for Windows - Space Cadet"
-!define $APPVERSION "v2.0.1"
+!define $APPVERSION "v2.1.0"
 !define $PRODUCT_PUBLISHER "adambonneruk"
 !define $ICON_PATH "assets\icon\installer.ico"
 !define $REG_PATH "Software\Microsoft\Windows\CurrentVersion\Uninstall\Space Cadet Pinball"

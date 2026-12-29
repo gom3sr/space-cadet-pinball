@@ -26,7 +26,7 @@ As a software developer I've written lots of code before but I wanted to tackle 
 ### Prerequisites & Build Instructions
 
 #### 1. NSIS (Nullsoft Scriptable Install System)
-- [Download NSIS](https://nsis.sourceforge.io/Download) from Sourceforge (currently [v3.08](https://prdownloads.sourceforge.net/nsis/nsis-3.08-setup.exe?download))
+- [Download NSIS](https://nsis.sourceforge.io/Download) from Sourceforge (currently [v3.13](https://prdownloads.sourceforge.net/nsis/nsis-3.13-setup.exe?download))
 - Add NSIS (Specifically ```makensis.exe``` to system ```PATH```)
 
 #### 2. Windows XP's ```PINBALL.EXE``` files
@@ -45,7 +45,7 @@ As a software developer I've written lots of code before but I wanted to tackle 
   start 'installer\assets\software\Pinball\checksum.sha1'
   ```
 
-### 3. Latest  [k4zmu2a/SpaceCadetPinball](https://github.com/k4zmu2a/SpaceCadetPinball/releases) release (currently [v2.0.1](https://github.com/k4zmu2a/SpaceCadetPinball/releases/tag/Release_2.0.1))
+### 3. Latest  [k4zmu2a/SpaceCadetPinball](https://github.com/k4zmu2a/SpaceCadetPinball/releases) release (currently [v2.1.0](https://github.com/k4zmu2a/SpaceCadetPinball/releases/tag/Release_2.1.0))
 
   > __Note__: Installer requires both x32/x86 and x64/x86-64 decompilations to be stored in _assets/software_ folder correctly
 
@@ -54,11 +54,11 @@ As a software developer I've written lots of code before but I wanted to tackle 
   ```powershell
   # Download, Unpack, and Place x86-64 k4zmu2a Files (with Clean-Up)
   # Assumes execution from project root
-  Invoke-WebRequest -Uri 'https://github.com/k4zmu2a/SpaceCadetPinball/releases/download/Release_2.0.1/SpaceCadetPinballx64Win.zip' -OutFile 'SpaceCadetPinballx64Win.zip' ; Expand-Archive 'SpaceCadetPinballx64Win.zip' 'installer\assets\software\SpaceCadetPinballx64Win\' ; rm -r -fo 'SpaceCadetPinballx64Win.zip'
+  Invoke-WebRequest -Uri 'https://github.com/k4zmu2a/SpaceCadetPinball/releases/download/Release_2.1.0/SpaceCadetPinballx64Win.zip' -OutFile 'SpaceCadetPinballx64Win.zip' ; Expand-Archive 'SpaceCadetPinballx64Win.zip' 'installer\assets\software\SpaceCadetPinballx64Win\' ; rm -r -fo 'SpaceCadetPinballx64Win.zip'
 
   # Download, Unpack, and Place x86 k4zmu2a Files (with Clean-Up)
   # Assumes execution from project root
-  Invoke-WebRequest -Uri 'https://github.com/k4zmu2a/SpaceCadetPinball/releases/download/Release_2.0.1/SpaceCadetPinballx86Win.zip' -OutFile 'SpaceCadetPinballx86Win.zip' ; Expand-Archive 'SpaceCadetPinballx86Win.zip' 'installer\assets\software\SpaceCadetPinballx86Win\' ; rm -r -fo 'SpaceCadetPinballx86Win.zip'
+  Invoke-WebRequest -Uri 'https://github.com/k4zmu2a/SpaceCadetPinball/releases/download/Release_2.1.0/SpaceCadetPinballx86Win.zip' -OutFile 'SpaceCadetPinballx86Win.zip' ; Expand-Archive 'SpaceCadetPinballx86Win.zip' 'installer\assets\software\SpaceCadetPinballx86Win\' ; rm -r -fo 'SpaceCadetPinballx86Win.zip'
   ```
 
 - Verify checksums
@@ -368,9 +368,9 @@ This project seeks to build secure, versatile and robust portable software. If y
 
 | File                        | SHA-1                                          |
 | --------------------------- | ---------------------------------------------- |
-| ```SDL2.dll```              | ```90295FE46BEE71FD6281555B2AFA3016D8284817``` |
-| ```SDL2_mixer.dll```        | ```1D61D908BFA16CE80E8947100C5F3F936B579C44``` |
-| ```SpaceCadetPinball.exe``` | ```36633D23707D07F9C0EC732E912DEB3FC4A0A402``` |
+| ```SDL2.dll```              | ```81BF9F8109D73604768BF5310F1F70AF62B72E43``` |
+| ```SDL2_mixer.dll```        | ```B58B433009FE14286748A1FA11CD2FAA7585ACFD``` |
+| ```SpaceCadetPinball.exe``` | ```5C1997C73166619BFBA00E02D06A45C00875952B``` |
 
 </details>
 
@@ -379,8 +379,8 @@ This project seeks to build secure, versatile and robust portable software. If y
 
 | File                        | SHA-1                                          |
 | --------------------------- | ---------------------------------------------- |
-| ```SDL2.dll```              | ```87DC7F544EAFF2CA22D9A0121876B8C9D30B405F``` |
-| ```SDL2_mixer.dll```        | ```4A2DAF5C75639AAC0216D26B73EBBD7F9D8A22E8``` |
-| ```SpaceCadetPinball.exe``` | ```6AE4C459199EE7AA9ACAB290986FB0C7104F3E1E``` |
+| ```SDL2.dll```              | ```1C7A4BC08A7D64734F6C6703430FDE674525BE3B``` |
+| ```SDL2_mixer.dll```        | ```1D7F850BBBBEB96BE0A2A0A672753F573925D744``` |
+| ```SpaceCadetPinball.exe``` | ```8CAE4EB2B90005D55F88177184869255F8C5226B``` |
 
 </details>
